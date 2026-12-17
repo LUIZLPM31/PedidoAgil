@@ -1,22 +1,27 @@
 <!DOCTYPE html>
 <html lang="pt-BR" class="scroll-smooth">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>PedidoÁgil PDV — Frente de Caixa Rápido + NFC-e para os 27 Estados</title>
-  <meta name="description" content="Sistema PDV local para lancherias, hamburguerias, pizzarias, restaurantes e deliverys. Emissão de NFC-e nos 27 estados, Comanda da Cozinha 80mm, Login por PIN e Relatórios do Dono. Teste grátis por 7 dias." />
+  <title>PedidoÁgil PDV</title>
+  <meta name="description"
+    content="Sistema PDV local para lancherias, hamburguerias, pizzarias, restaurantes e deliverys. Emissão de NFC-e nos 27 estados, Comanda da Cozinha 80mm, Login por PIN e Relatórios do Dono. Teste grátis por 7 dias." />
   <link rel="icon" type="image/x-icon" href="./favicon.ico" />
 
   <!-- Open Graph / Preview bonito ao compartilhar no WhatsApp e Facebook -->
   <meta property="og:type" content="website" />
   <meta property="og:title" content="PedidoÁgil PDV — Sistema PDV + NFC-e (Teste Grátis 7 Dias)" />
-  <meta property="og:description" content="Balcão, Mesas, Delivery, Comanda 80mm, NFC-e nos 27 estados, Login por PIN e Relatórios Gerenciais. Baixe e teste grátis por 7 dias no seu Windows." />
+  <meta property="og:description"
+    content="Balcão, Mesas, Delivery, Comanda 80mm, NFC-e nos 27 estados, Login por PIN e Relatórios Gerenciais. Baixe e teste grátis por 7 dias no seu Windows." />
   <meta property="og:image" content="./capa-og.jpg" />
 
   <!-- Fontes Humanizadas: Outfit + Plus Jakarta Sans -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet" />
 
   <!-- Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
@@ -48,42 +53,70 @@
       font-family: 'Plus Jakarta Sans', sans-serif;
       background-color: #FAF8F5;
     }
-    h1, h2, h3, h4, .font-display {
+
+    h1,
+    h2,
+    h3,
+    h4,
+    .font-display {
       font-family: 'Outfit', sans-serif;
     }
+
     @keyframes floatSlow {
-      0%, 100% { transform: translateY(0px); }
-      50% { transform: translateY(-6px); }
+
+      0%,
+      100% {
+        transform: translateY(0px);
+      }
+
+      50% {
+        transform: translateY(-6px);
+      }
     }
+
     .animate-float {
       animation: floatSlow 4.5s ease-in-out infinite;
     }
+
     .tab-panel {
       display: none;
       animation: fadeSlide 0.25s ease-out;
     }
+
     .tab-panel.active {
       display: block;
     }
+
     @keyframes fadeSlide {
-      from { opacity: 0; transform: translateY(6px); }
-      to { opacity: 1; transform: translateY(0); }
+      from {
+        opacity: 0;
+        transform: translateY(6px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
     }
+
     .faq-content {
       max-height: 0;
       overflow: hidden;
       transition: max-height 0.3s ease, opacity 0.25s ease;
       opacity: 0;
     }
+
     .faq-item.open .faq-content {
       max-height: 320px;
       opacity: 1;
     }
+
     .faq-item.open .faq-chevron {
       transform: rotate(180deg);
     }
   </style>
 </head>
+
 <body class="bg-warm-50 text-stone-800 antialiased overflow-x-hidden selection:bg-orange-200 selection:text-stone-900">
 
   <!-- Barra de Destaque Superior -->
@@ -95,7 +128,9 @@
       </span>
       <span class="text-stone-400 hidden sm:inline">•</span>
       <span class="text-stone-300">Teste completo por <strong>7 dias grátis</strong> direto no seu PC Windows</span>
-      <a href="https://drive.google.com/file/d/1E_7xS7hZsOVPVp2jjp7jweIiCpZJyRlE/view?usp=sharing" target="_blank" rel="noopener" class="underline decoration-amber-400/70 underline-offset-2 font-semibold text-amber-300 hover:text-amber-200 transition-colors">
+      <a href="https://github.com/LUIZLPM31/LUIZLPM31-pedidoagil-pdv-downloads/releases/latest/download/PedidoAgil.PDV.Setup.1.0.0.exe" target="_blank"
+        rel="noopener"
+        class="underline decoration-amber-400/70 underline-offset-2 font-semibold text-amber-300 hover:text-amber-200 transition-colors">
         Baixar agora →
       </a>
     </div>
@@ -105,10 +140,12 @@
   <header class="sticky top-0 z-40 bg-warm-50/85 backdrop-blur-md border-b border-stone-200/80">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-18 py-3 flex items-center justify-between gap-4">
       <a href="#" class="flex items-center gap-3 group">
-        <img src="./logo.png" alt="Logo PedidoÁgil PDV" class="w-11 h-11 rounded-xl shadow-sm transition-transform duration-300 group-hover:scale-105" />
+        <img src="./logo.png" alt="Logo PedidoÁgil PDV"
+          class="w-11 h-11 rounded-xl shadow-sm transition-transform duration-300 group-hover:scale-105" />
         <div class="leading-tight">
           <div class="font-display font-extrabold text-xl tracking-tight text-stone-900">
-            Pedido<span class="text-orange-600">Ágil</span> <span class="text-xs font-bold align-middle bg-amber-100 text-amber-800 px-2 py-0.5 rounded-full ml-0.5">PDV</span>
+            Pedido<span class="text-orange-600">Ágil</span> <span
+              class="text-xs font-bold align-middle bg-amber-100 text-amber-800 px-2 py-0.5 rounded-full ml-0.5">PDV</span>
           </div>
           <div class="text-[11px] font-medium text-stone-500 hidden sm:block">Frente de Caixa + NFC-e Nacional</div>
         </div>
@@ -123,11 +160,15 @@
       </nav>
 
       <div class="flex items-center gap-2.5">
-        <a href="https://wa.me/5551993238721?text=Ol%C3%A1%20Luiz!%20Vi%20o%20site%20do%20Pedido%C3%81gil%20PDV%20e%20quero%20tirar%20uma%20d%C3%BAvida." target="_blank" rel="noopener" class="hidden sm:inline-flex items-center gap-2 rounded-full border border-emerald-200 bg-emerald-50 px-4 py-2.5 text-sm font-semibold text-emerald-800 transition-all duration-300 hover:-translate-y-0.5 hover:bg-emerald-100">
+        <a href="https://wa.me/5551993238721?text=Ol%C3%A1%20Luiz!%20Vi%20o%20site%20do%20Pedido%C3%81gil%20PDV%20e%20quero%20tirar%20uma%20d%C3%BAvida."
+          target="_blank" rel="noopener"
+          class="hidden sm:inline-flex items-center gap-2 rounded-full border border-emerald-200 bg-emerald-50 px-4 py-2.5 text-sm font-semibold text-emerald-800 transition-all duration-300 hover:-translate-y-0.5 hover:bg-emerald-100">
           <i data-lucide="message-circle" class="w-4 h-4 text-emerald-600"></i>
           WhatsApp
         </a>
-        <a href="https://drive.google.com/file/d/1E_7xS7hZsOVPVp2jjp7jweIiCpZJyRlE/view?usp=sharing" target="_blank" rel="noopener" class="group inline-flex items-center gap-1.5 sm:gap-2 rounded-full bg-gradient-to-r from-orange-600 to-amber-500 px-3.5 sm:px-5 py-2 sm:py-2.5 text-xs sm:text-sm font-bold text-white shadow-lg shadow-orange-500/25 transition-all duration-300 hover:-translate-y-0.5 hover:shadow-orange-500/40 shrink-0">
+        <a href="https://github.com/LUIZLPM31/LUIZLPM31-pedidoagil-pdv-downloads/releases/latest/download/PedidoAgil.PDV.Setup.1.0.0.exe" target="_blank"
+          rel="noopener"
+          class="group inline-flex items-center gap-1.5 sm:gap-2 rounded-full bg-gradient-to-r from-orange-600 to-amber-500 px-3.5 sm:px-5 py-2 sm:py-2.5 text-xs sm:text-sm font-bold text-white shadow-lg shadow-orange-500/25 transition-all duration-300 hover:-translate-y-0.5 hover:shadow-orange-500/40 shrink-0">
           <i data-lucide="download" class="w-4 h-4 transition-transform duration-300 group-hover:translate-y-0.5"></i>
           <span class="sm:hidden">Testar Grátis</span>
           <span class="hidden sm:inline">Testar 7 Dias Grátis</span>
@@ -137,7 +178,8 @@
   </header>
 
   <!-- HERO SECTION -->
-  <section class="relative overflow-hidden bg-gradient-to-br from-warm-50 via-orange-50/45 to-amber-50/40 pt-12 pb-16 lg:pt-20 lg:pb-24">
+  <section
+    class="relative overflow-hidden bg-gradient-to-br from-warm-50 via-orange-50/45 to-amber-50/40 pt-12 pb-16 lg:pt-20 lg:pb-24">
     <!-- Detalhes orgânicos suaves no fundo -->
     <div class="pointer-events-none absolute -top-24 -right-24 w-96 h-96 rounded-full bg-amber-300/20 blur-3xl"></div>
     <div class="pointer-events-none absolute bottom-0 -left-24 w-80 h-80 rounded-full bg-orange-300/15 blur-3xl"></div>
@@ -147,26 +189,35 @@
 
         <!-- Coluna Esquerda: Copy de Alta Conversão -->
         <div class="lg:col-span-6 min-w-0 space-y-6">
-          <div class="inline-flex flex-wrap items-center gap-2 rounded-full bg-emerald-50 border border-emerald-200/80 px-3.5 py-1.5 text-xs sm:text-sm font-semibold text-emerald-800 shadow-sm max-w-full">
+          <div
+            class="inline-flex flex-wrap items-center gap-2 rounded-full bg-emerald-50 border border-emerald-200/80 px-3.5 py-1.5 text-xs sm:text-sm font-semibold text-emerald-800 shadow-sm max-w-full">
             <span class="w-2 h-2 rounded-full bg-emerald-500 shrink-0"></span>
             <span>NFC-e nos 27 Estados + Reforma Tributária pronta</span>
           </div>
 
-          <h1 class="font-display text-3xl sm:text-5xl lg:text-[54px] font-extrabold tracking-tight text-stone-900 leading-[1.1]">
-            O PDV que <span class="text-transparent bg-clip-text bg-gradient-to-r from-orange-600 to-amber-500">não trava no pico</span> e emite NFC-e em segundos.
+          <h1
+            class="font-display text-3xl sm:text-5xl lg:text-[54px] font-extrabold tracking-tight text-stone-900 leading-[1.1]">
+            O PDV que <span class="text-transparent bg-clip-text bg-gradient-to-r from-orange-600 to-amber-500">não
+              trava no pico</span> e emite NFC-e em segundos.
           </h1>
 
           <p class="text-base sm:text-lg text-stone-600 leading-relaxed max-w-xl">
-            Feito sob medida para <strong>lancherias, hamburguerias, pizzarias, restaurantes e deliverys</strong>. Roda 100% local no Windows com Balcão rápido, Mesas, Comanda da Cozinha 80mm, Login por PIN e Relatórios do Dono.
+            Feito sob medida para <strong>lancherias, hamburguerias, pizzarias, restaurantes e deliverys</strong>. Roda
+            100% local no Windows com Balcão rápido, Mesas, Comanda da Cozinha 80mm, Login por PIN e Relatórios do Dono.
           </p>
 
           <!-- CTAs Principais -->
           <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5 pt-2">
-            <a href="https://drive.google.com/file/d/1E_7xS7hZsOVPVp2jjp7jweIiCpZJyRlE/view?usp=sharing" target="_blank" rel="noopener" class="group inline-flex items-center justify-center gap-2.5 rounded-full bg-gradient-to-r from-orange-600 to-amber-500 px-7 py-4 text-base font-bold text-white shadow-xl shadow-orange-600/25 transition-all duration-300 hover:-translate-y-1 hover:shadow-orange-600/40">
-              <i data-lucide="download" class="w-5 h-5 transition-transform duration-300 group-hover:translate-y-0.5"></i>
+            <a href="https://github.com/LUIZLPM31/LUIZLPM31-pedidoagil-pdv-downloads/releases/latest/download/PedidoAgil.PDV.Setup.1.0.0.exe" target="_blank"
+              rel="noopener"
+              class="group inline-flex items-center justify-center gap-2.5 rounded-full bg-gradient-to-r from-orange-600 to-amber-500 px-7 py-4 text-base font-bold text-white shadow-xl shadow-orange-600/25 transition-all duration-300 hover:-translate-y-1 hover:shadow-orange-600/40">
+              <i data-lucide="download"
+                class="w-5 h-5 transition-transform duration-300 group-hover:translate-y-0.5"></i>
               Baixar Teste Grátis (7 Dias)
             </a>
-            <a href="https://wa.me/5551993238721?text=Ol%C3%A1%20Luiz!%20Quero%20conhecer%20o%20Pedido%C3%81gil%20PDV%20para%20o%20meu%20neg%C3%B3cio." target="_blank" rel="noopener" class="group inline-flex items-center justify-center gap-2.5 rounded-full bg-emerald-600 px-6 py-4 text-base font-bold text-white shadow-lg shadow-emerald-600/20 transition-all duration-300 hover:-translate-y-1 hover:bg-emerald-700">
+            <a href="https://wa.me/5551993238721?text=Ol%C3%A1%20Luiz!%20Quero%20conhecer%20o%20Pedido%C3%81gil%20PDV%20para%20o%20meu%20neg%C3%B3cio."
+              target="_blank" rel="noopener"
+              class="group inline-flex items-center justify-center gap-2.5 rounded-full bg-emerald-600 px-6 py-4 text-base font-bold text-white shadow-lg shadow-emerald-600/20 transition-all duration-300 hover:-translate-y-1 hover:bg-emerald-700">
               <i data-lucide="message-circle" class="w-5 h-5"></i>
               Chamar no WhatsApp
             </a>
@@ -180,7 +231,8 @@
             <span class="inline-flex items-center gap-1.5">
               <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-600"></i> Botão "Carregar Demo" incluso
             </span>
-            <a href="./Apresentacao-PedidoAgil-PDV.pdf" target="_blank" class="inline-flex items-center gap-1.5 text-orange-700 hover:text-orange-800 underline underline-offset-2 font-semibold">
+            <a href="./Apresentacao-PedidoAgil-PDV.pdf" target="_blank"
+              class="inline-flex items-center gap-1.5 text-orange-700 hover:text-orange-800 underline underline-offset-2 font-semibold">
               <i data-lucide="file-text" class="w-4 h-4"></i> Ver apresentação em PDF
             </a>
           </div>
@@ -188,35 +240,43 @@
 
         <!-- Coluna Direita: Preview Interativo do Sistema -->
         <div class="lg:col-span-6 min-w-0">
-          <div class="rounded-3xl bg-stone-900 text-stone-100 p-4 sm:p-5 shadow-2xl shadow-stone-900/25 border border-stone-700/80 overflow-hidden">
+          <div
+            class="rounded-3xl bg-stone-900 text-stone-100 p-4 sm:p-5 shadow-2xl shadow-stone-900/25 border border-stone-700/80 overflow-hidden">
             <!-- Barra superior simulada do PedidoÁgil PDV -->
             <div class="flex flex-wrap items-center justify-between gap-2 pb-3.5 mb-3.5 border-b border-stone-800">
               <div class="flex items-center gap-2.5">
                 <img src="./logo.png" alt="Ícone PedidoÁgil" class="w-8 h-8 rounded-lg" />
                 <div>
-                  <div class="font-display font-bold text-sm text-white leading-none">PedidoÁgil PDV <span class="text-[10px] font-semibold bg-amber-500/20 text-amber-300 px-1.5 py-0.5 rounded ml-1">Windows</span></div>
+                  <div class="font-display font-bold text-sm text-white leading-none">PedidoÁgil PDV <span
+                      class="text-[10px] font-semibold bg-amber-500/20 text-amber-300 px-1.5 py-0.5 rounded ml-1">Windows</span>
+                  </div>
                   <div class="text-[11px] text-stone-400 mt-0.5 flex items-center gap-1.5">
                     <span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span> SEFAZ Ativa • 27 Estados
                   </div>
                 </div>
               </div>
-              <span class="text-[11px] font-bold bg-amber-500/15 text-amber-300 border border-amber-500/30 px-2.5 py-1 rounded-full">
+              <span
+                class="text-[11px] font-bold bg-amber-500/15 text-amber-300 border border-amber-500/30 px-2.5 py-1 rounded-full">
                 Modo Demo Pronto
               </span>
             </div>
 
             <!-- Abas interativas -->
             <div class="grid grid-cols-4 gap-1.5 bg-stone-950/70 p-1.5 rounded-xl mb-4" role="tablist">
-              <button type="button" data-tab="balcao" class="tab-btn active rounded-lg px-2 py-2 text-[11px] sm:text-xs font-bold transition-all bg-gradient-to-r from-orange-600 to-amber-500 text-white shadow">
+              <button type="button" data-tab="balcao"
+                class="tab-btn active rounded-lg px-2 py-2 text-[11px] sm:text-xs font-bold transition-all bg-gradient-to-r from-orange-600 to-amber-500 text-white shadow">
                 Balcão
               </button>
-              <button type="button" data-tab="nfce" class="tab-btn rounded-lg px-2 py-2 text-[11px] sm:text-xs font-semibold text-stone-400 hover:text-white transition-all">
+              <button type="button" data-tab="nfce"
+                class="tab-btn rounded-lg px-2 py-2 text-[11px] sm:text-xs font-semibold text-stone-400 hover:text-white transition-all">
                 NFC-e
               </button>
-              <button type="button" data-tab="relatorios" class="tab-btn rounded-lg px-2 py-2 text-[11px] sm:text-xs font-semibold text-stone-400 hover:text-white transition-all">
+              <button type="button" data-tab="relatorios"
+                class="tab-btn rounded-lg px-2 py-2 text-[11px] sm:text-xs font-semibold text-stone-400 hover:text-white transition-all">
                 Relatórios
               </button>
-              <button type="button" data-tab="pin" class="tab-btn rounded-lg px-2 py-2 text-[11px] sm:text-xs font-semibold text-stone-400 hover:text-white transition-all">
+              <button type="button" data-tab="pin"
+                class="tab-btn rounded-lg px-2 py-2 text-[11px] sm:text-xs font-semibold text-stone-400 hover:text-white transition-all">
                 PIN & Caixa
               </button>
             </div>
@@ -239,16 +299,21 @@
                   <div class="text-[11px] text-stone-400">Baixa automática de estoque</div>
                 </div>
               </div>
-              <div class="rounded-xl bg-stone-950/70 border border-stone-800 p-3.5 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+              <div
+                class="rounded-xl bg-stone-950/70 border border-stone-800 p-3.5 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
                 <div>
-                  <div class="text-[11px] uppercase tracking-wider text-stone-400 font-semibold">Comanda #142 • Delivery</div>
-                  <div class="font-display text-2xl font-extrabold text-white mt-0.5">R$ 41,00 <span class="text-xs font-semibold text-emerald-400">• PIX Pago</span></div>
+                  <div class="text-[11px] uppercase tracking-wider text-stone-400 font-semibold">Comanda #142 • Delivery
+                  </div>
+                  <div class="font-display text-2xl font-extrabold text-white mt-0.5">R$ 41,00 <span
+                      class="text-xs font-semibold text-emerald-400">• PIX Pago</span></div>
                 </div>
                 <div class="flex flex-col gap-1.5 text-right">
-                  <span class="inline-flex items-center gap-1 rounded-lg bg-orange-600/20 border border-orange-500/40 px-2.5 py-1 text-[11px] font-bold text-amber-300">
+                  <span
+                    class="inline-flex items-center gap-1 rounded-lg bg-orange-600/20 border border-orange-500/40 px-2.5 py-1 text-[11px] font-bold text-amber-300">
                     <i data-lucide="printer" class="w-3.5 h-3.5"></i> Comanda Cozinha 80mm
                   </span>
-                  <span class="inline-flex items-center gap-1 rounded-lg bg-emerald-600/20 border border-emerald-500/40 px-2.5 py-1 text-[11px] font-bold text-emerald-300">
+                  <span
+                    class="inline-flex items-center gap-1 rounded-lg bg-emerald-600/20 border border-emerald-500/40 px-2.5 py-1 text-[11px] font-bold text-emerald-300">
                     <i data-lucide="receipt" class="w-3.5 h-3.5"></i> Emitir NFC-e (F4)
                   </span>
                 </div>
@@ -257,7 +322,8 @@
 
             <!-- Painel 2: NFC-e -->
             <div id="tab-nfce" class="tab-panel space-y-3">
-              <div class="rounded-xl bg-stone-800/90 border border-emerald-500/30 p-3.5 flex items-center justify-between">
+              <div
+                class="rounded-xl bg-stone-800/90 border border-emerald-500/30 p-3.5 flex items-center justify-between">
                 <div class="flex items-center gap-3">
                   <div class="w-10 h-10 rounded-xl bg-emerald-500/20 text-emerald-400 flex items-center justify-center">
                     <i data-lucide="shield-check" class="w-5 h-5"></i>
@@ -267,12 +333,14 @@
                     <div class="text-[11px] text-stone-400">Protocolo oficial + QR Code + Reforma IBS/CBS</div>
                   </div>
                 </div>
-                <span class="text-xs font-bold text-emerald-400 bg-emerald-500/15 px-2.5 py-1 rounded-full">100% Fiscal</span>
+                <span class="text-xs font-bold text-emerald-400 bg-emerald-500/15 px-2.5 py-1 rounded-full">100%
+                  Fiscal</span>
               </div>
               <div class="grid grid-cols-2 gap-2.5 text-xs">
                 <div class="rounded-xl bg-stone-950/70 border border-stone-800 p-3">
                   <div class="text-stone-400">Cobertura Nacional</div>
-                  <div class="font-display font-bold text-amber-400 text-base mt-0.5">27 Estados • 5.570 Municípios</div>
+                  <div class="font-display font-bold text-amber-400 text-base mt-0.5">27 Estados • 5.570 Municípios
+                  </div>
                 </div>
                 <div class="rounded-xl bg-stone-950/70 border border-stone-800 p-3">
                   <div class="text-stone-400">Para o Contador</div>
@@ -323,7 +391,8 @@
                       <i data-lucide="key-round" class="w-4 h-4 text-amber-400"></i>
                       Aprovação de Supervisor por PIN
                     </div>
-                    <div class="text-[11px] text-stone-400 mt-0.5">Caixa bloqueado para cancelar nota, dar desconto ou fazer sangria sem seu PIN</div>
+                    <div class="text-[11px] text-stone-400 mt-0.5">Caixa bloqueado para cancelar nota, dar desconto ou
+                      fazer sangria sem seu PIN</div>
                   </div>
                 </div>
                 <div class="grid grid-cols-3 gap-2 mt-3 text-center text-[11px]">
@@ -344,7 +413,8 @@
             </div>
 
             <!-- Rodapé do Mockup -->
-            <div class="mt-3.5 pt-3 border-t border-stone-800 flex items-center justify-between text-[11px] text-stone-400">
+            <div
+              class="mt-3.5 pt-3 border-t border-stone-800 flex items-center justify-between text-[11px] text-stone-400">
               <span>Clique nas abas acima para explorar</span>
               <span class="text-amber-400 font-semibold">100% Local • SQLite Ultra-rápido</span>
             </div>
@@ -358,14 +428,16 @@
   <!-- Faixa de Segmentos Atendidos -->
   <section class="border-y border-stone-200/80 bg-warm-100/70 py-5">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="flex flex-wrap items-center justify-center gap-2.5 sm:gap-3 text-xs sm:text-sm font-semibold text-stone-700">
+      <div
+        class="flex flex-wrap items-center justify-center gap-2.5 sm:gap-3 text-xs sm:text-sm font-semibold text-stone-700">
         <span class="text-stone-500 mr-1">Ideal para:</span>
         <span class="rounded-full bg-white/90 border border-stone-200 px-3.5 py-1.5 shadow-sm">🍔 Hamburguerias</span>
         <span class="rounded-full bg-white/90 border border-stone-200 px-3.5 py-1.5 shadow-sm">🥪 Lancherias</span>
         <span class="rounded-full bg-white/90 border border-stone-200 px-3.5 py-1.5 shadow-sm">🍕 Pizzarias</span>
         <span class="rounded-full bg-white/90 border border-stone-200 px-3.5 py-1.5 shadow-sm">🍽️ Restaurantes</span>
         <span class="rounded-full bg-white/90 border border-stone-200 px-3.5 py-1.5 shadow-sm">🛵 Deliverys</span>
-        <span class="rounded-full bg-white/90 border border-stone-200 px-3.5 py-1.5 shadow-sm">🍨 Açaíterias & Padarias</span>
+        <span class="rounded-full bg-white/90 border border-stone-200 px-3.5 py-1.5 shadow-sm">🍨 Açaíterias &
+          Padarias</span>
       </div>
     </div>
   </section>
@@ -374,79 +446,103 @@
   <section id="recursos" class="py-16 lg:py-24">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="max-w-2xl mx-auto text-center mb-14">
-        <span class="inline-block rounded-full bg-orange-100 text-orange-800 px-3.5 py-1 text-xs font-bold uppercase tracking-wider mb-3">Tudo que você precisa no caixa</span>
+        <span
+          class="inline-block rounded-full bg-orange-100 text-orange-800 px-3.5 py-1 text-xs font-bold uppercase tracking-wider mb-3">Tudo
+          que você precisa no caixa</span>
         <h2 class="font-display text-3xl sm:text-4xl font-extrabold tracking-tight text-stone-900">
           Por que donos escolhem o PedidoÁgil PDV
         </h2>
         <p class="mt-3 text-stone-600 text-base sm:text-lg leading-relaxed">
-          Nada de telas lentas, mensalidades absurdas ou sistemas que caem na sexta-feira à noite. Feito para vender rápido e te dar controle real.
+          Nada de telas lentas, mensalidades absurdas ou sistemas que caem na sexta-feira à noite. Feito para vender
+          rápido e te dar controle real.
         </p>
       </div>
 
       <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
         <!-- Card 1 -->
-        <div class="group flex flex-col rounded-2xl bg-white p-7 shadow-sm border border-stone-200/70 transition-all duration-300 hover:shadow-xl hover:shadow-stone-300/40 hover:-translate-y-1 hover:border-orange-200">
-          <div class="mb-5 inline-flex h-12 w-12 items-center justify-center rounded-xl bg-orange-50 text-orange-600 transition-colors duration-300 group-hover:bg-orange-600 group-hover:text-white">
+        <div
+          class="group flex flex-col rounded-2xl bg-white p-7 shadow-sm border border-stone-200/70 transition-all duration-300 hover:shadow-xl hover:shadow-stone-300/40 hover:-translate-y-1 hover:border-orange-200">
+          <div
+            class="mb-5 inline-flex h-12 w-12 items-center justify-center rounded-xl bg-orange-50 text-orange-600 transition-colors duration-300 group-hover:bg-orange-600 group-hover:text-white">
             <i data-lucide="zap" class="w-6 h-6"></i>
           </div>
           <h3 class="font-display text-xl font-bold text-stone-900 mb-2">Balcão, Mesas & Delivery</h3>
           <p class="text-stone-600 text-sm leading-relaxed">
-            Lance pedidos em segundos com atalhos (<code class="bg-stone-100 px-1.5 py-0.5 rounded text-xs font-bold">F2</code>, <code class="bg-stone-100 px-1.5 py-0.5 rounded text-xs font-bold">F4</code>, <code class="bg-stone-100 px-1.5 py-0.5 rounded text-xs font-bold">F8</code>), adicionais, observações e impressão térmica 80mm separada para Cozinha, Entrega e Cliente.
+            Lance pedidos em segundos com atalhos (<code
+              class="bg-stone-100 px-1.5 py-0.5 rounded text-xs font-bold">F2</code>, <code
+              class="bg-stone-100 px-1.5 py-0.5 rounded text-xs font-bold">F4</code>, <code
+              class="bg-stone-100 px-1.5 py-0.5 rounded text-xs font-bold">F8</code>), adicionais, observações e
+            impressão térmica 80mm separada para Cozinha, Entrega e Cliente.
           </p>
         </div>
 
         <!-- Card 2 -->
-        <div class="group flex flex-col rounded-2xl bg-white p-7 shadow-sm border border-stone-200/70 transition-all duration-300 hover:shadow-xl hover:shadow-stone-300/40 hover:-translate-y-1 hover:border-emerald-200">
-          <div class="mb-5 inline-flex h-12 w-12 items-center justify-center rounded-xl bg-emerald-50 text-emerald-600 transition-colors duration-300 group-hover:bg-emerald-600 group-hover:text-white">
+        <div
+          class="group flex flex-col rounded-2xl bg-white p-7 shadow-sm border border-stone-200/70 transition-all duration-300 hover:shadow-xl hover:shadow-stone-300/40 hover:-translate-y-1 hover:border-emerald-200">
+          <div
+            class="mb-5 inline-flex h-12 w-12 items-center justify-center rounded-xl bg-emerald-50 text-emerald-600 transition-colors duration-300 group-hover:bg-emerald-600 group-hover:text-white">
             <i data-lucide="file-check-2" class="w-6 h-6"></i>
           </div>
           <h3 class="font-display text-xl font-bold text-stone-900 mb-2">NFC-e Oficial nos 27 Estados</h3>
           <p class="text-stone-600 text-sm leading-relaxed">
-            Emissão e cancelamento oficial direto na SEFAZ com Certificado A1, busca automática por CEP/IBGE, QR Code térmico e exportação de todos os XMLs do mês em <strong>.ZIP</strong> para o contador.
+            Emissão e cancelamento oficial direto na SEFAZ com Certificado A1, busca automática por CEP/IBGE, QR Code
+            térmico e exportação de todos os XMLs do mês em <strong>.ZIP</strong> para o contador.
           </p>
         </div>
 
         <!-- Card 3 -->
-        <div class="group flex flex-col rounded-2xl bg-white p-7 shadow-sm border border-stone-200/70 transition-all duration-300 hover:shadow-xl hover:shadow-stone-300/40 hover:-translate-y-1 hover:border-amber-200">
-          <div class="mb-5 inline-flex h-12 w-12 items-center justify-center rounded-xl bg-amber-50 text-amber-600 transition-colors duration-300 group-hover:bg-amber-500 group-hover:text-white">
+        <div
+          class="group flex flex-col rounded-2xl bg-white p-7 shadow-sm border border-stone-200/70 transition-all duration-300 hover:shadow-xl hover:shadow-stone-300/40 hover:-translate-y-1 hover:border-amber-200">
+          <div
+            class="mb-5 inline-flex h-12 w-12 items-center justify-center rounded-xl bg-amber-50 text-amber-600 transition-colors duration-300 group-hover:bg-amber-500 group-hover:text-white">
             <i data-lucide="lock" class="w-6 h-6"></i>
           </div>
           <h3 class="font-display text-xl font-bold text-stone-900 mb-2">Login por PIN & Permissões</h3>
           <p class="text-stone-600 text-sm leading-relaxed">
-            Defina quem é Dono, Gerente ou Caixa. Bloqueie cancelamento de nota, sangria ou descontos sem o <strong>PIN de Supervisor na hora</strong> e acompanhe tudo no registro de auditoria.
+            Defina quem é Dono, Gerente ou Caixa. Bloqueie cancelamento de nota, sangria ou descontos sem o <strong>PIN
+              de Supervisor na hora</strong> e acompanhe tudo no registro de auditoria.
           </p>
         </div>
 
         <!-- Card 4 -->
-        <div class="group flex flex-col rounded-2xl bg-white p-7 shadow-sm border border-stone-200/70 transition-all duration-300 hover:shadow-xl hover:shadow-stone-300/40 hover:-translate-y-1 hover:border-orange-200">
-          <div class="mb-5 inline-flex h-12 w-12 items-center justify-center rounded-xl bg-orange-50 text-orange-600 transition-colors duration-300 group-hover:bg-orange-600 group-hover:text-white">
+        <div
+          class="group flex flex-col rounded-2xl bg-white p-7 shadow-sm border border-stone-200/70 transition-all duration-300 hover:shadow-xl hover:shadow-stone-300/40 hover:-translate-y-1 hover:border-orange-200">
+          <div
+            class="mb-5 inline-flex h-12 w-12 items-center justify-center rounded-xl bg-orange-50 text-orange-600 transition-colors duration-300 group-hover:bg-orange-600 group-hover:text-white">
             <i data-lucide="bar-chart-3" class="w-6 h-6"></i>
           </div>
           <h3 class="font-display text-xl font-bold text-stone-900 mb-2">Relatórios Reais pro Dono</h3>
           <p class="text-stone-600 text-sm leading-relaxed">
-            Veja faturamento por período e horário de pico, ticket médio, Curva ABC dos campeões de venda, lucro bruto estimado e exporte planilhas prontas em <strong>Excel (.xlsx)</strong>.
+            Veja faturamento por período e horário de pico, ticket médio, Curva ABC dos campeões de venda, lucro bruto
+            estimado e exporte planilhas prontas em <strong>Excel (.xlsx)</strong>.
           </p>
         </div>
 
         <!-- Card 5 -->
-        <div class="group flex flex-col rounded-2xl bg-white p-7 shadow-sm border border-stone-200/70 transition-all duration-300 hover:shadow-xl hover:shadow-stone-300/40 hover:-translate-y-1 hover:border-amber-200">
-          <div class="mb-5 inline-flex h-12 w-12 items-center justify-center rounded-xl bg-amber-50 text-amber-600 transition-colors duration-300 group-hover:bg-amber-500 group-hover:text-white">
+        <div
+          class="group flex flex-col rounded-2xl bg-white p-7 shadow-sm border border-stone-200/70 transition-all duration-300 hover:shadow-xl hover:shadow-stone-300/40 hover:-translate-y-1 hover:border-amber-200">
+          <div
+            class="mb-5 inline-flex h-12 w-12 items-center justify-center rounded-xl bg-amber-50 text-amber-600 transition-colors duration-300 group-hover:bg-amber-500 group-hover:text-white">
             <i data-lucide="hard-drive" class="w-6 h-6"></i>
           </div>
           <h3 class="font-display text-xl font-bold text-stone-900 mb-2">100% Local — Não Trava Nunca</h3>
           <p class="text-stone-600 text-sm leading-relaxed">
-            Banco de dados SQLite direto no seu computador. Se a internet oscilar no sábado à noite, seu balcão, estoque e impressora continuam rodando liso, com backup em 1 clique.
+            Banco de dados SQLite direto no seu computador. Se a internet oscilar no sábado à noite, seu balcão, estoque
+            e impressora continuam rodando liso, com backup em 1 clique.
           </p>
         </div>
 
         <!-- Card 6 -->
-        <div class="group flex flex-col rounded-2xl bg-white p-7 shadow-sm border border-stone-200/70 transition-all duration-300 hover:shadow-xl hover:shadow-stone-300/40 hover:-translate-y-1 hover:border-emerald-200">
-          <div class="mb-5 inline-flex h-12 w-12 items-center justify-center rounded-xl bg-emerald-50 text-emerald-600 transition-colors duration-300 group-hover:bg-emerald-600 group-hover:text-white">
+        <div
+          class="group flex flex-col rounded-2xl bg-white p-7 shadow-sm border border-stone-200/70 transition-all duration-300 hover:shadow-xl hover:shadow-stone-300/40 hover:-translate-y-1 hover:border-emerald-200">
+          <div
+            class="mb-5 inline-flex h-12 w-12 items-center justify-center rounded-xl bg-emerald-50 text-emerald-600 transition-colors duration-300 group-hover:bg-emerald-600 group-hover:text-white">
             <i data-lucide="message-square-heart" class="w-6 h-6"></i>
           </div>
           <h3 class="font-display text-xl font-bold text-stone-900 mb-2">Recupere Clientes no WhatsApp</h3>
           <p class="text-stone-600 text-sm leading-relaxed">
-            O sistema identifica clientes que não compram há mais de 30 dias e monta o aviso pronto para chamar no WhatsApp — além de importar seu cardápio e clientes por planilha Excel.
+            O sistema identifica clientes que não compram há mais de 30 dias e monta o aviso pronto para chamar no
+            WhatsApp — além de importar seu cardápio e clientes por planilha Excel.
           </p>
         </div>
       </div>
@@ -455,18 +551,23 @@
 
   <!-- DESTAQUE FISCAL NACIONAL (27 ESTADOS) -->
   <section id="fiscal" class="py-16 lg:py-20 bg-stone-900 text-stone-100 relative overflow-hidden">
-    <div class="pointer-events-none absolute -right-24 top-1/2 -translate-y-1/2 w-96 h-96 rounded-full bg-amber-500/10 blur-3xl"></div>
+    <div
+      class="pointer-events-none absolute -right-24 top-1/2 -translate-y-1/2 w-96 h-96 rounded-full bg-amber-500/10 blur-3xl">
+    </div>
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
       <div class="grid lg:grid-cols-12 gap-10 items-center">
         <div class="lg:col-span-7 space-y-5">
-          <span class="inline-flex items-center gap-2 rounded-full bg-amber-500/15 border border-amber-500/30 px-3.5 py-1 text-xs font-bold uppercase tracking-wider text-amber-300">
+          <span
+            class="inline-flex items-center gap-2 rounded-full bg-amber-500/15 border border-amber-500/30 px-3.5 py-1 text-xs font-bold uppercase tracking-wider text-amber-300">
             <i data-lucide="map-pin" class="w-3.5 h-3.5"></i> Homologado para todo o Brasil
           </span>
           <h2 class="font-display text-3xl sm:text-4xl font-extrabold tracking-tight text-white">
             Emissor de NFC-e pronto para os <span class="text-amber-400">27 estados</span> e para a Reforma Tributária.
           </h2>
           <p class="text-stone-300 text-base leading-relaxed">
-            Seja qual for o seu estado, basta digitar o CEP da empresa que o PedidoÁgil preenche automaticamente a UF e o código IBGE oficial entre os 5.570 municípios brasileiros, configura o fuso horário da SEFAZ e emite em segundos.
+            Seja qual for o seu estado, basta digitar o CEP da empresa que o PedidoÁgil preenche automaticamente a UF e
+            o código IBGE oficial entre os 5.570 municípios brasileiros, configura o fuso horário da SEFAZ e emite em
+            segundos.
           </p>
           <div class="grid sm:grid-cols-2 gap-3.5 pt-2">
             <div class="flex items-start gap-3 rounded-xl bg-stone-800/70 border border-stone-700/70 p-4">
@@ -480,7 +581,8 @@
               <i data-lucide="check-circle-2" class="w-5 h-5 text-emerald-400 shrink-0 mt-0.5"></i>
               <div class="text-sm">
                 <div class="font-bold text-white">Reforma Tributária (IBS/CBS)</div>
-                <div class="text-stone-400 text-xs mt-0.5">Estrutura NT 2025.002 pronta para ativar quando precisar</div>
+                <div class="text-stone-400 text-xs mt-0.5">Estrutura NT 2025.002 pronta para ativar quando precisar
+                </div>
               </div>
             </div>
             <div class="flex items-start gap-3 rounded-xl bg-stone-800/70 border border-stone-700/70 p-4">
@@ -504,7 +606,8 @@
           <div class="rounded-2xl bg-stone-800/80 border border-stone-700 p-6 space-y-4">
             <div class="flex items-center justify-between">
               <h3 class="font-display font-bold text-lg text-white">Estados Suportados (27/27)</h3>
-              <span class="text-xs font-bold text-emerald-400 bg-emerald-500/15 px-2.5 py-1 rounded-full">100% Ativo</span>
+              <span class="text-xs font-bold text-emerald-400 bg-emerald-500/15 px-2.5 py-1 rounded-full">100%
+                Ativo</span>
             </div>
             <div class="flex flex-wrap gap-1.5 text-xs font-bold">
               <span class="px-2.5 py-1 rounded-lg bg-stone-900 text-amber-300 border border-stone-700">AC</span>
@@ -536,7 +639,8 @@
               <span class="px-2.5 py-1 rounded-lg bg-stone-900 text-amber-300 border border-stone-700">TO</span>
             </div>
             <p class="text-xs text-stone-400 leading-relaxed pt-1">
-              Suporte completo a Certificado Digital A1 (.pfx), CSC, Responsável Técnico / CSRT para estados que exigem e impressoras térmicas 80mm (Elgin, Bematech, Epson, Daruma, Control iD e similares).
+              Suporte completo a Certificado Digital A1 (.pfx), CSC, Responsável Técnico / CSRT para estados que exigem
+              e impressoras térmicas 80mm (Elgin, Bematech, Epson, Daruma, Control iD e similares).
             </p>
           </div>
         </div>
@@ -548,47 +652,63 @@
   <section id="como-testar" class="py-16 lg:py-24 bg-gradient-to-b from-warm-50 to-orange-50/40">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="max-w-2xl mx-auto text-center mb-12">
-        <span class="inline-block rounded-full bg-emerald-100 text-emerald-800 px-3.5 py-1 text-xs font-bold uppercase tracking-wider mb-3">Sem compromisso • Sem cartão</span>
+        <span
+          class="inline-block rounded-full bg-emerald-100 text-emerald-800 px-3.5 py-1 text-xs font-bold uppercase tracking-wider mb-3">Sem
+          compromisso • Sem cartão</span>
         <h2 class="font-display text-3xl sm:text-4xl font-extrabold tracking-tight text-stone-900">
           Teste grátis por 7 dias em 2 minutos
         </h2>
         <p class="mt-3 text-stone-600 text-base">
-          Você não precisa nem cadastrar produtos antes: o sistema já vem com dados de demonstração para testar tudo na hora.
+          Você não precisa nem cadastrar produtos antes: o sistema já vem com dados de demonstração para testar tudo na
+          hora.
         </p>
       </div>
 
       <div class="grid md:grid-cols-3 gap-6">
         <div class="rounded-2xl bg-white p-6 border border-stone-200/80 shadow-sm">
-          <div class="w-10 h-10 rounded-full bg-orange-600 text-white font-display font-extrabold flex items-center justify-center text-lg mb-4">1</div>
+          <div
+            class="w-10 h-10 rounded-full bg-orange-600 text-white font-display font-extrabold flex items-center justify-center text-lg mb-4">
+            1</div>
           <h3 class="font-display text-lg font-bold text-stone-900 mb-2">Baixe e instale no Windows</h3>
           <p class="text-sm text-stone-600 leading-relaxed">
-            Clique no botão de download abaixo. No Google Drive, clique em <strong>"Fazer download mesmo assim"</strong>. Se o Windows mostrar a tela azul do SmartScreen, clique em <strong>"Mais informações" → "Executar assim mesmo"</strong>.
+            Clique no botão de download abaixo — o instalador começa a baixar direto na hora. Se o Windows mostrar a tela azul do SmartScreen, clique em <strong>"Mais informações" →
+              "Executar assim mesmo"</strong>.
           </p>
         </div>
 
         <div class="rounded-2xl bg-white p-6 border border-stone-200/80 shadow-sm">
-          <div class="w-10 h-10 rounded-full bg-amber-500 text-white font-display font-extrabold flex items-center justify-center text-lg mb-4">2</div>
+          <div
+            class="w-10 h-10 rounded-full bg-amber-500 text-white font-display font-extrabold flex items-center justify-center text-lg mb-4">
+            2</div>
           <h3 class="font-display text-lg font-bold text-stone-900 mb-2">Entre com o PIN 1234</h3>
           <p class="text-sm text-stone-600 leading-relaxed">
-            Ao abrir o PedidoÁgil PDV, digite o PIN inicial do Administrador (<code class="bg-stone-100 px-2 py-0.5 rounded font-bold text-stone-900">1234</code>) e clique no botão <strong>"Carregar Demo"</strong> no topo para preencher cardápio, clientes e vendas fictícias.
+            Ao abrir o PedidoÁgil PDV, digite o PIN inicial do Administrador (<code
+              class="bg-stone-100 px-2 py-0.5 rounded font-bold text-stone-900">1234</code>) e clique no botão
+            <strong>"Carregar Demo"</strong> no topo para preencher cardápio, clientes e vendas fictícias.
           </p>
         </div>
 
         <div class="rounded-2xl bg-white p-6 border border-stone-200/80 shadow-sm">
-          <div class="w-10 h-10 rounded-full bg-emerald-600 text-white font-display font-extrabold flex items-center justify-center text-lg mb-4">3</div>
+          <div
+            class="w-10 h-10 rounded-full bg-emerald-600 text-white font-display font-extrabold flex items-center justify-center text-lg mb-4">
+            3</div>
           <h3 class="font-display text-lg font-bold text-stone-900 mb-2">Gostou? Ative sem perder nada</h3>
           <p class="text-sm text-stone-600 leading-relaxed">
-            Quando quiser cadastrar seus próprios produtos, clique em <strong>"Limpar Demo"</strong>. Para liberar sua licença definitiva, é só enviar seu código no WhatsApp e colar a chave no sistema!
+            Quando quiser cadastrar seus próprios produtos, clique em <strong>"Limpar Demo"</strong>. Para liberar sua
+            licença definitiva, é só enviar seu código no WhatsApp e colar a chave no sistema!
           </p>
         </div>
       </div>
 
       <div class="mt-10 text-center flex flex-col sm:flex-row items-center justify-center gap-3.5">
-        <a href="https://drive.google.com/file/d/1E_7xS7hZsOVPVp2jjp7jweIiCpZJyRlE/view?usp=sharing" target="_blank" rel="noopener" class="group inline-flex items-center justify-center gap-2.5 rounded-full bg-gradient-to-r from-orange-600 to-amber-500 px-8 py-4 text-base font-bold text-white shadow-xl shadow-orange-600/25 transition-all duration-300 hover:-translate-y-1 hover:shadow-orange-600/40">
+        <a href="https://github.com/LUIZLPM31/LUIZLPM31-pedidoagil-pdv-downloads/releases/latest/download/PedidoAgil.PDV.Setup.1.0.0.exe" target="_blank"
+          rel="noopener"
+          class="group inline-flex items-center justify-center gap-2.5 rounded-full bg-gradient-to-r from-orange-600 to-amber-500 px-8 py-4 text-base font-bold text-white shadow-xl shadow-orange-600/25 transition-all duration-300 hover:-translate-y-1 hover:shadow-orange-600/40">
           <i data-lucide="download" class="w-5 h-5"></i>
           Baixar Instalador Windows (7 Dias Grátis)
         </a>
-        <a href="./Apresentacao-PedidoAgil-PDV.pdf" target="_blank" class="inline-flex items-center justify-center gap-2 rounded-full border border-stone-300 bg-white px-6 py-4 text-sm font-bold text-stone-700 transition-all duration-300 hover:-translate-y-0.5 hover:border-orange-300 hover:text-orange-700">
+        <a href="./Apresentacao-PedidoAgil-PDV.pdf" target="_blank"
+          class="inline-flex items-center justify-center gap-2 rounded-full border border-stone-300 bg-white px-6 py-4 text-sm font-bold text-stone-700 transition-all duration-300 hover:-translate-y-0.5 hover:border-orange-300 hover:text-orange-700">
           <i data-lucide="file-text" class="w-4 h-4"></i>
           Baixar Apresentação em PDF
         </a>
@@ -600,18 +720,22 @@
   <section id="planos" class="py-16 lg:py-24 bg-warm-50">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="max-w-2xl mx-auto text-center mb-14">
-        <span class="inline-block rounded-full bg-amber-100 text-amber-900 px-3.5 py-1 text-xs font-bold uppercase tracking-wider mb-3">Investimento Justo</span>
+        <span
+          class="inline-block rounded-full bg-amber-100 text-amber-900 px-3.5 py-1 text-xs font-bold uppercase tracking-wider mb-3">Investimento
+          Justo</span>
         <h2 class="font-display text-3xl sm:text-4xl font-extrabold tracking-tight text-stone-900">
           Escolha o plano ideal para o seu negócio
         </h2>
         <p class="mt-3 text-stone-600 text-base">
-          Todos os planos incluem sistema completo, emissão de NFC-e ilimitada, atualizações e suporte humano direto no WhatsApp.
+          Todos os planos incluem sistema completo, emissão de NFC-e ilimitada, atualizações e suporte humano direto no
+          WhatsApp.
         </p>
       </div>
 
       <div class="grid lg:grid-cols-3 gap-6 items-stretch">
         <!-- Plano Mensal -->
-        <div class="flex flex-col rounded-3xl bg-white p-7 border border-stone-200 shadow-sm transition-all duration-300 hover:shadow-xl hover:-translate-y-1">
+        <div
+          class="flex flex-col rounded-3xl bg-white p-7 border border-stone-200 shadow-sm transition-all duration-300 hover:shadow-xl hover:-translate-y-1">
           <div class="text-sm font-bold uppercase tracking-wider text-stone-500">Mensal</div>
           <div class="mt-3 flex items-baseline gap-1">
             <span class="text-sm font-semibold text-stone-500">R$</span>
@@ -621,21 +745,30 @@
           <p class="text-xs text-stone-500 mt-1.5">Sem fidelidade abusiva. Renove quando quiser.</p>
 
           <ul class="mt-6 space-y-3 text-sm text-stone-700 flex-1">
-            <li class="flex items-center gap-2.5"><i data-lucide="check" class="w-4 h-4 text-emerald-600 shrink-0"></i> Balcão, Mesas & Delivery ilimitados</li>
-            <li class="flex items-center gap-2.5"><i data-lucide="check" class="w-4 h-4 text-emerald-600 shrink-0"></i> Emissão de NFC-e nos 27 estados</li>
-            <li class="flex items-center gap-2.5"><i data-lucide="check" class="w-4 h-4 text-emerald-600 shrink-0"></i> Login por PIN + Permissões de equipe</li>
-            <li class="flex items-center gap-2.5"><i data-lucide="check" class="w-4 h-4 text-emerald-600 shrink-0"></i> Relatórios gerenciais + Exportação Excel/ZIP</li>
-            <li class="flex items-center gap-2.5"><i data-lucide="check" class="w-4 h-4 text-emerald-600 shrink-0"></i> Suporte direto no WhatsApp</li>
+            <li class="flex items-center gap-2.5"><i data-lucide="check" class="w-4 h-4 text-emerald-600 shrink-0"></i>
+              Balcão, Mesas & Delivery ilimitados</li>
+            <li class="flex items-center gap-2.5"><i data-lucide="check" class="w-4 h-4 text-emerald-600 shrink-0"></i>
+              Emissão de NFC-e nos 27 estados</li>
+            <li class="flex items-center gap-2.5"><i data-lucide="check" class="w-4 h-4 text-emerald-600 shrink-0"></i>
+              Login por PIN + Permissões de equipe</li>
+            <li class="flex items-center gap-2.5"><i data-lucide="check" class="w-4 h-4 text-emerald-600 shrink-0"></i>
+              Relatórios gerenciais + Exportação Excel/ZIP</li>
+            <li class="flex items-center gap-2.5"><i data-lucide="check" class="w-4 h-4 text-emerald-600 shrink-0"></i>
+              Suporte direto no WhatsApp</li>
           </ul>
 
-          <a href="https://wa.me/5551993238721?text=Ol%C3%A1%20Luiz!%20Quero%20contratar%20o%20Plano%20Mensal%20(R%24%2099%2Fm%C3%AAs)%20do%20Pedido%C3%81gil%20PDV." target="_blank" rel="noopener" class="mt-7 w-full inline-flex items-center justify-center gap-2 rounded-full border-2 border-stone-900 px-5 py-3.5 text-sm font-bold text-stone-900 transition-all duration-300 hover:bg-stone-900 hover:text-white">
+          <a href="https://wa.me/5551993238721?text=Ol%C3%A1%20Luiz!%20Quero%20contratar%20o%20Plano%20Mensal%20(R%24%2099%2Fm%C3%AAs)%20do%20Pedido%C3%81gil%20PDV."
+            target="_blank" rel="noopener"
+            class="mt-7 w-full inline-flex items-center justify-center gap-2 rounded-full border-2 border-stone-900 px-5 py-3.5 text-sm font-bold text-stone-900 transition-all duration-300 hover:bg-stone-900 hover:text-white">
             Escolher Mensal
           </a>
         </div>
 
         <!-- Plano Trimestral (Destaque) -->
-        <div class="relative flex flex-col rounded-3xl bg-stone-900 text-stone-100 p-7 border-2 border-amber-500 shadow-2xl shadow-orange-900/15 transition-all duration-300 hover:-translate-y-1">
-          <div class="absolute -top-3.5 left-1/2 -translate-x-1/2 rounded-full bg-gradient-to-r from-orange-600 to-amber-500 px-4 py-1 text-xs font-extrabold uppercase tracking-wider text-white shadow">
+        <div
+          class="relative flex flex-col rounded-3xl bg-stone-900 text-stone-100 p-7 border-2 border-amber-500 shadow-2xl shadow-orange-900/15 transition-all duration-300 hover:-translate-y-1">
+          <div
+            class="absolute -top-3.5 left-1/2 -translate-x-1/2 rounded-full bg-gradient-to-r from-orange-600 to-amber-500 px-4 py-1 text-xs font-extrabold uppercase tracking-wider text-white shadow">
             Mais Escolhido
           </div>
           <div class="text-sm font-bold uppercase tracking-wider text-amber-400">Trimestral</div>
@@ -647,24 +780,33 @@
           <p class="text-xs text-amber-300/90 font-semibold mt-1.5">R$ 267 a cada 3 meses • Economia de R$ 30</p>
 
           <ul class="mt-6 space-y-3 text-sm text-stone-200 flex-1">
-            <li class="flex items-center gap-2.5"><i data-lucide="check" class="w-4 h-4 text-amber-400 shrink-0"></i> Tudo do Plano Mensal incluso</li>
-            <li class="flex items-center gap-2.5"><i data-lucide="check" class="w-4 h-4 text-amber-400 shrink-0"></i> Prioridade no suporte via WhatsApp</li>
-            <li class="flex items-center gap-2.5"><i data-lucide="check" class="w-4 h-4 text-amber-400 shrink-0"></i> Atualizações fiscais e Reforma Tributária</li>
-            <li class="flex items-center gap-2.5"><i data-lucide="check" class="w-4 h-4 text-amber-400 shrink-0"></i> Ajuda na importação inicial por Excel</li>
-            <li class="flex items-center gap-2.5"><i data-lucide="check" class="w-4 h-4 text-amber-400 shrink-0"></i> Sem taxas extras por nota emitida</li>
+            <li class="flex items-center gap-2.5"><i data-lucide="check" class="w-4 h-4 text-amber-400 shrink-0"></i>
+              Tudo do Plano Mensal incluso</li>
+            <li class="flex items-center gap-2.5"><i data-lucide="check" class="w-4 h-4 text-amber-400 shrink-0"></i>
+              Prioridade no suporte via WhatsApp</li>
+            <li class="flex items-center gap-2.5"><i data-lucide="check" class="w-4 h-4 text-amber-400 shrink-0"></i>
+              Atualizações fiscais e Reforma Tributária</li>
+            <li class="flex items-center gap-2.5"><i data-lucide="check" class="w-4 h-4 text-amber-400 shrink-0"></i>
+              Ajuda na importação inicial por Excel</li>
+            <li class="flex items-center gap-2.5"><i data-lucide="check" class="w-4 h-4 text-amber-400 shrink-0"></i>
+              Sem taxas extras por nota emitida</li>
           </ul>
 
-          <a href="https://wa.me/5551993238721?text=Ol%C3%A1%20Luiz!%20Quero%20contratar%20o%20Plano%20Trimestral%20(R%24%20267)%20do%20Pedido%C3%81gil%20PDV." target="_blank" rel="noopener" class="mt-7 w-full inline-flex items-center justify-center gap-2 rounded-full bg-gradient-to-r from-orange-600 to-amber-500 px-5 py-3.5 text-sm font-bold text-white shadow-lg shadow-orange-600/30 transition-all duration-300 hover:brightness-110">
+          <a href="https://wa.me/5551993238721?text=Ol%C3%A1%20Luiz!%20Quero%20contratar%20o%20Plano%20Trimestral%20(R%24%20267)%20do%20Pedido%C3%81gil%20PDV."
+            target="_blank" rel="noopener"
+            class="mt-7 w-full inline-flex items-center justify-center gap-2 rounded-full bg-gradient-to-r from-orange-600 to-amber-500 px-5 py-3.5 text-sm font-bold text-white shadow-lg shadow-orange-600/30 transition-all duration-300 hover:brightness-110">
             Escolher Trimestral
             <i data-lucide="arrow-right" class="w-4 h-4"></i>
           </a>
         </div>
 
         <!-- Plano Anual -->
-        <div class="flex flex-col rounded-3xl bg-white p-7 border border-emerald-200 shadow-sm transition-all duration-300 hover:shadow-xl hover:-translate-y-1">
+        <div
+          class="flex flex-col rounded-3xl bg-white p-7 border border-emerald-200 shadow-sm transition-all duration-300 hover:shadow-xl hover:-translate-y-1">
           <div class="flex items-center justify-between">
             <span class="text-sm font-bold uppercase tracking-wider text-emerald-700">Anual</span>
-            <span class="rounded-full bg-emerald-100 text-emerald-800 px-2.5 py-0.5 text-[11px] font-bold">3 meses grátis</span>
+            <span class="rounded-full bg-emerald-100 text-emerald-800 px-2.5 py-0.5 text-[11px] font-bold">3 meses
+              grátis</span>
           </div>
           <div class="mt-3 flex items-baseline gap-1">
             <span class="text-sm font-semibold text-stone-500">R$</span>
@@ -674,31 +816,44 @@
           <p class="text-xs text-emerald-700 font-semibold mt-1.5">R$ 890/ano • Implantação assistida grátis!</p>
 
           <ul class="mt-6 space-y-3 text-sm text-stone-700 flex-1">
-            <li class="flex items-center gap-2.5"><i data-lucide="check" class="w-4 h-4 text-emerald-600 shrink-0"></i> Tudo do Plano Trimestral incluso</li>
-            <li class="flex items-center gap-2.5"><i data-lucide="check" class="w-4 h-4 text-emerald-600 shrink-0"></i> <span><strong>Implantação assistida grátis</strong> (economia R$ 150)</span></li>
-            <li class="flex items-center gap-2.5"><i data-lucide="check" class="w-4 h-4 text-emerald-600 shrink-0"></i> Configuração remota do Certificado A1 e CSC</li>
-            <li class="flex items-center gap-2.5"><i data-lucide="check" class="w-4 h-4 text-emerald-600 shrink-0"></i> Configuração da impressora térmica 80mm</li>
-            <li class="flex items-center gap-2.5"><i data-lucide="check" class="w-4 h-4 text-emerald-600 shrink-0"></i> 12 meses de tranquilidade no caixa</li>
+            <li class="flex items-center gap-2.5"><i data-lucide="check" class="w-4 h-4 text-emerald-600 shrink-0"></i>
+              Tudo do Plano Trimestral incluso</li>
+            <li class="flex items-center gap-2.5"><i data-lucide="check" class="w-4 h-4 text-emerald-600 shrink-0"></i>
+              <span><strong>Implantação assistida grátis</strong> (economia R$ 150)</span></li>
+            <li class="flex items-center gap-2.5"><i data-lucide="check" class="w-4 h-4 text-emerald-600 shrink-0"></i>
+              Configuração remota do Certificado A1 e CSC</li>
+            <li class="flex items-center gap-2.5"><i data-lucide="check" class="w-4 h-4 text-emerald-600 shrink-0"></i>
+              Configuração da impressora térmica 80mm</li>
+            <li class="flex items-center gap-2.5"><i data-lucide="check" class="w-4 h-4 text-emerald-600 shrink-0"></i>
+              12 meses de tranquilidade no caixa</li>
           </ul>
 
-          <a href="https://wa.me/5551993238721?text=Ol%C3%A1%20Luiz!%20Quero%20contratar%20o%20Plano%20Anual%20(R%24%20890%20com%20implanta%C3%A7%C3%A3o%20gr%C3%A1tis)%20do%20Pedido%C3%81gil%20PDV." target="_blank" rel="noopener" class="mt-7 w-full inline-flex items-center justify-center gap-2 rounded-full bg-emerald-600 px-5 py-3.5 text-sm font-bold text-white shadow-md shadow-emerald-600/20 transition-all duration-300 hover:bg-emerald-700">
+          <a href="https://wa.me/5551993238721?text=Ol%C3%A1%20Luiz!%20Quero%20contratar%20o%20Plano%20Anual%20(R%24%20890%20com%20implanta%C3%A7%C3%A3o%20gr%C3%A1tis)%20do%20Pedido%C3%81gil%20PDV."
+            target="_blank" rel="noopener"
+            class="mt-7 w-full inline-flex items-center justify-center gap-2 rounded-full bg-emerald-600 px-5 py-3.5 text-sm font-bold text-white shadow-md shadow-emerald-600/20 transition-all duration-300 hover:bg-emerald-700">
             Escolher Anual + Implantação Grátis
           </a>
         </div>
       </div>
 
       <!-- Banner Implantação Assistida -->
-      <div class="mt-8 rounded-2xl bg-warm-100 border border-stone-200 p-5 sm:p-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+      <div
+        class="mt-8 rounded-2xl bg-warm-100 border border-stone-200 p-5 sm:p-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
         <div class="flex items-start gap-3.5">
           <div class="w-11 h-11 rounded-xl bg-orange-100 text-orange-700 flex items-center justify-center shrink-0">
             <i data-lucide="headset" class="w-5 h-5"></i>
           </div>
           <div>
-            <h3 class="font-display font-bold text-base text-stone-900">Quer ajuda para deixar tudo pronto no primeiro dia?</h3>
-            <p class="text-sm text-stone-600">Oferecemos <strong>Implantação Assistida opcional (R$ 150)</strong>: configuramos seu Certificado A1, impressora 80mm, importação do cardápio e treinamento da equipe (já inclusa grátis no Plano Anual).</p>
+            <h3 class="font-display font-bold text-base text-stone-900">Quer ajuda para deixar tudo pronto no primeiro
+              dia?</h3>
+            <p class="text-sm text-stone-600">Oferecemos <strong>Implantação Assistida opcional (R$ 150)</strong>:
+              configuramos seu Certificado A1, impressora 80mm, importação do cardápio e treinamento da equipe (já
+              inclusa grátis no Plano Anual).</p>
           </div>
         </div>
-        <a href="https://wa.me/5551993238721?text=Ol%C3%A1%20Luiz!%20Quero%20saber%20sobre%20a%20implanta%C3%A7%C3%A3o%20assistida%20do%20Pedido%C3%81gil%20PDV." target="_blank" rel="noopener" class="shrink-0 rounded-full bg-white border border-stone-300 px-5 py-2.5 text-sm font-bold text-stone-800 hover:border-orange-400 hover:text-orange-700 transition-colors">
+        <a href="https://wa.me/5551993238721?text=Ol%C3%A1%20Luiz!%20Quero%20saber%20sobre%20a%20implanta%C3%A7%C3%A3o%20assistida%20do%20Pedido%C3%81gil%20PDV."
+          target="_blank" rel="noopener"
+          class="shrink-0 rounded-full bg-white border border-stone-300 px-5 py-2.5 text-sm font-bold text-stone-800 hover:border-orange-400 hover:text-orange-700 transition-colors">
           Falar com Luiz
         </a>
       </div>
@@ -709,58 +864,79 @@
   <section id="faq" class="py-16 lg:py-20 bg-warm-100/60 border-t border-stone-200/70">
     <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="text-center mb-10">
-        <span class="inline-block rounded-full bg-stone-200 text-stone-700 px-3.5 py-1 text-xs font-bold uppercase tracking-wider mb-3">Tire suas dúvidas</span>
+        <span
+          class="inline-block rounded-full bg-stone-200 text-stone-700 px-3.5 py-1 text-xs font-bold uppercase tracking-wider mb-3">Tire
+          suas dúvidas</span>
         <h2 class="font-display text-3xl font-extrabold text-stone-900">Perguntas Frequentes</h2>
       </div>
 
       <div class="space-y-3">
         <div class="faq-item open rounded-2xl bg-white border border-stone-200/80 shadow-sm">
-          <button type="button" class="faq-trigger w-full flex items-center justify-between gap-4 p-5 text-left font-display font-bold text-stone-900">
+          <button type="button"
+            class="faq-trigger w-full flex items-center justify-between gap-4 p-5 text-left font-display font-bold text-stone-900">
             <span>Funciona para emissão de NFC-e no meu estado?</span>
-            <i data-lucide="chevron-down" class="faq-chevron w-5 h-5 text-stone-500 transition-transform duration-300 shrink-0"></i>
+            <i data-lucide="chevron-down"
+              class="faq-chevron w-5 h-5 text-stone-500 transition-transform duration-300 shrink-0"></i>
           </button>
           <div class="faq-content px-5 pb-5 text-sm text-stone-600 leading-relaxed">
-            Sim! O PedidoÁgil PDV atende todos os <strong>27 estados do Brasil</strong> (SEFAZ próprias e SVRS), com tabela offline dos 5.570 municípios IBGE e preenchimento automático pelo CEP. Basta ter seu Certificado Digital A1 (.pfx) e código CSC do estado.
+            Sim! O PedidoÁgil PDV atende todos os <strong>27 estados do Brasil</strong> (SEFAZ próprias e SVRS), com
+            tabela offline dos 5.570 municípios IBGE e preenchimento automático pelo CEP. Basta ter seu Certificado
+            Digital A1 (.pfx) e código CSC do estado.
           </div>
         </div>
 
         <div class="faq-item rounded-2xl bg-white border border-stone-200/80 shadow-sm">
-          <button type="button" class="faq-trigger w-full flex items-center justify-between gap-4 p-5 text-left font-display font-bold text-stone-900">
+          <button type="button"
+            class="faq-trigger w-full flex items-center justify-between gap-4 p-5 text-left font-display font-bold text-stone-900">
             <span>Funciona com minha impressora térmica 80mm?</span>
-            <i data-lucide="chevron-down" class="faq-chevron w-5 h-5 text-stone-500 transition-transform duration-300 shrink-0"></i>
+            <i data-lucide="chevron-down"
+              class="faq-chevron w-5 h-5 text-stone-500 transition-transform duration-300 shrink-0"></i>
           </button>
           <div class="faq-content px-5 pb-5 text-sm text-stone-600 leading-relaxed">
-            Sim! É compatível com qualquer impressora térmica não fiscal de 80mm instalada no Windows (Elgin, Bematech, Epson, Daruma, Control iD, Knup, etc.), imprimindo Cupom/DANFE com QR Code, Comanda da Cozinha (sem preços) e Comanda de Entrega.
+            Sim! É compatível com qualquer impressora térmica não fiscal de 80mm instalada no Windows (Elgin, Bematech,
+            Epson, Daruma, Control iD, Knup, etc.), imprimindo Cupom/DANFE com QR Code, Comanda da Cozinha (sem preços)
+            e Comanda de Entrega.
           </div>
         </div>
 
         <div class="faq-item rounded-2xl bg-white border border-stone-200/80 shadow-sm">
-          <button type="button" class="faq-trigger w-full flex items-center justify-between gap-4 p-5 text-left font-display font-bold text-stone-900">
+          <button type="button"
+            class="faq-trigger w-full flex items-center justify-between gap-4 p-5 text-left font-display font-bold text-stone-900">
             <span>Preciso cadastrar todos os meus produtos do zero?</span>
-            <i data-lucide="chevron-down" class="faq-chevron w-5 h-5 text-stone-500 transition-transform duration-300 shrink-0"></i>
+            <i data-lucide="chevron-down"
+              class="faq-chevron w-5 h-5 text-stone-500 transition-transform duration-300 shrink-0"></i>
           </button>
           <div class="faq-content px-5 pb-5 text-sm text-stone-600 leading-relaxed">
-            Não! Você pode importar seus produtos e clientes direto de uma planilha Excel/CSV em poucos cliques — e ainda conta com o modo <strong>"Carregar Demo"</strong> para testar o sistema inteiro antes mesmo de colocar seus dados.
+            Não! Você pode importar seus produtos e clientes direto de uma planilha Excel/CSV em poucos cliques — e
+            ainda conta com o modo <strong>"Carregar Demo"</strong> para testar o sistema inteiro antes mesmo de colocar
+            seus dados.
           </div>
         </div>
 
         <div class="faq-item rounded-2xl bg-white border border-stone-200/80 shadow-sm">
-          <button type="button" class="faq-trigger w-full flex items-center justify-between gap-4 p-5 text-left font-display font-bold text-stone-900">
+          <button type="button"
+            class="faq-trigger w-full flex items-center justify-between gap-4 p-5 text-left font-display font-bold text-stone-900">
             <span>Por que o Windows mostra um aviso azul ao abrir o instalador?</span>
-            <i data-lucide="chevron-down" class="faq-chevron w-5 h-5 text-stone-500 transition-transform duration-300 shrink-0"></i>
+            <i data-lucide="chevron-down"
+              class="faq-chevron w-5 h-5 text-stone-500 transition-transform duration-300 shrink-0"></i>
           </button>
           <div class="faq-content px-5 pb-5 text-sm text-stone-600 leading-relaxed">
-            Esse aviso (Windows SmartScreen) aparece automaticamente para instaladores novos no Windows. É totalmente seguro: basta clicar em <strong>"Mais informações"</strong> e depois em <strong>"Executar assim mesmo"</strong> para concluir a instalação em segundos.
+            Esse aviso (Windows SmartScreen) aparece automaticamente para instaladores novos no Windows. É totalmente
+            seguro: basta clicar em <strong>"Mais informações"</strong> e depois em <strong>"Executar assim
+              mesmo"</strong> para concluir a instalação em segundos.
           </div>
         </div>
 
         <div class="faq-item rounded-2xl bg-white border border-stone-200/80 shadow-sm">
-          <button type="button" class="faq-trigger w-full flex items-center justify-between gap-4 p-5 text-left font-display font-bold text-stone-900">
+          <button type="button"
+            class="faq-trigger w-full flex items-center justify-between gap-4 p-5 text-left font-display font-bold text-stone-900">
             <span>Quando terminar os 7 dias grátis, perco meus dados cadastrados?</span>
-            <i data-lucide="chevron-down" class="faq-chevron w-5 h-5 text-stone-500 transition-transform duration-300 shrink-0"></i>
+            <i data-lucide="chevron-down"
+              class="faq-chevron w-5 h-5 text-stone-500 transition-transform duration-300 shrink-0"></i>
           </button>
           <div class="faq-content px-5 pb-5 text-sm text-stone-600 leading-relaxed">
-            De jeito nenhum! Todos os seus produtos, clientes, pedidos e configurações ficam salvos no seu computador. Ao colar a chave de ativação enviada no WhatsApp, o sistema libera imediatamente de onde você parou.
+            De jeito nenhum! Todos os seus produtos, clientes, pedidos e configurações ficam salvos no seu computador.
+            Ao colar a chave de ativação enviada no WhatsApp, o sistema libera imediatamente de onde você parou.
           </div>
         </div>
       </div>
@@ -774,14 +950,19 @@
         Pronto para agilizar seu balcão e ter controle total do seu caixa?
       </h2>
       <p class="text-orange-50 text-base sm:text-lg max-w-2xl mx-auto">
-        Baixe agora o PedidoÁgil PDV, teste gratuitamente por 7 dias no seu computador e fale direto com o desenvolvedor no WhatsApp se precisar de ajuda.
+        Baixe agora o PedidoÁgil PDV, teste gratuitamente por 7 dias no seu computador e fale direto com o desenvolvedor
+        no WhatsApp se precisar de ajuda.
       </p>
       <div class="flex flex-col sm:flex-row items-center justify-center gap-3.5 pt-2">
-        <a href="https://drive.google.com/file/d/1E_7xS7hZsOVPVp2jjp7jweIiCpZJyRlE/view?usp=sharing" target="_blank" rel="noopener" class="inline-flex items-center justify-center gap-2.5 rounded-full bg-stone-900 px-8 py-4 text-base font-bold text-white shadow-xl transition-all duration-300 hover:-translate-y-1 hover:bg-stone-800">
+        <a href="https://github.com/LUIZLPM31/LUIZLPM31-pedidoagil-pdv-downloads/releases/latest/download/PedidoAgil.PDV.Setup.1.0.0.exe" target="_blank"
+          rel="noopener"
+          class="inline-flex items-center justify-center gap-2.5 rounded-full bg-stone-900 px-8 py-4 text-base font-bold text-white shadow-xl transition-all duration-300 hover:-translate-y-1 hover:bg-stone-800">
           <i data-lucide="download" class="w-5 h-5 text-amber-400"></i>
           Baixar Teste Grátis (7 Dias)
         </a>
-        <a href="https://wa.me/5551993238721?text=Ol%C3%A1%20Luiz!%20Quero%20testar%20o%20Pedido%C3%81gil%20PDV%20no%20meu%20estabelecimento." target="_blank" rel="noopener" class="inline-flex items-center justify-center gap-2.5 rounded-full bg-white px-7 py-4 text-base font-bold text-emerald-700 shadow-lg transition-all duration-300 hover:-translate-y-1 hover:bg-emerald-50">
+        <a href="https://wa.me/5551993238721?text=Ol%C3%A1%20Luiz!%20Quero%20testar%20o%20Pedido%C3%81gil%20PDV%20no%20meu%20estabelecimento."
+          target="_blank" rel="noopener"
+          class="inline-flex items-center justify-center gap-2.5 rounded-full bg-white px-7 py-4 text-base font-bold text-emerald-700 shadow-lg transition-all duration-300 hover:-translate-y-1 hover:bg-emerald-50">
           <i data-lucide="message-circle" class="w-5 h-5 text-emerald-600"></i>
           WhatsApp (51) 99323-8721
         </a>
@@ -800,14 +981,17 @@
         </div>
       </div>
       <div class="text-xs text-stone-500 text-center sm:text-right">
-        <div>Suporte e Vendas: <a href="https://wa.me/5551993238721" target="_blank" rel="noopener" class="text-amber-400 hover:underline font-semibold">(51) 99323-8721</a></div>
+        <div>Suporte e Vendas: <a href="https://wa.me/5551993238721" target="_blank" rel="noopener"
+            class="text-amber-400 hover:underline font-semibold">(51) 99323-8721</a></div>
         <div class="mt-1">© <span id="year"></span> PedidoÁgil PDV. Todos os direitos reservados.</div>
       </div>
     </div>
   </footer>
 
   <!-- Botão Flutuante do WhatsApp -->
-  <a href="https://wa.me/5551993238721?text=Ol%C3%A1%20Luiz!%20Vim%20pelo%20site%20do%20Pedido%C3%81gil%20PDV%20e%20quero%20saber%20mais." target="_blank" rel="noopener" aria-label="Falar no WhatsApp" class="fixed bottom-5 right-5 z-50 group flex items-center gap-2.5 rounded-full bg-emerald-600 text-white px-4 py-3.5 shadow-2xl shadow-emerald-900/35 transition-all duration-300 hover:scale-105 hover:bg-emerald-700">
+  <a href="https://wa.me/5551993238721?text=Ol%C3%A1%20Luiz!%20Vim%20pelo%20site%20do%20Pedido%C3%81gil%20PDV%20e%20quero%20saber%20mais."
+    target="_blank" rel="noopener" aria-label="Falar no WhatsApp"
+    class="fixed bottom-5 right-5 z-50 group flex items-center gap-2.5 rounded-full bg-emerald-600 text-white px-4 py-3.5 shadow-2xl shadow-emerald-900/35 transition-all duration-300 hover:scale-105 hover:bg-emerald-700">
     <i data-lucide="message-circle" class="w-6 h-6"></i>
     <span class="hidden sm:inline text-sm font-bold pr-1">Falar no WhatsApp</span>
   </a>
@@ -849,4 +1033,5 @@
     });
   </script>
 </body>
+
 </html>
